@@ -17,21 +17,21 @@ A 2D side-scrolling **action fighting game** written in **C++** with the **iGrap
 The game opens with a wave of **flying enemies**. After you destroy 5 of them, the three levels begin. The current level is shown at the top of the screen, next to your health bar and score.
 
 ### Level 1
-A green winged enemy that throws fireballs while flying enemies keep attacking. It has a **6-hit** health bar.
+A green winged enemy throws fireballs while flying enemies keep attacking. It has a **6-hit** health bar. *(Below: Aric answers with Spura Balls.)*
 
 <p align="center"><img src="screenshots/level1_gameplay.jpg" alt="Level 1 gameplay" width="760"></p>
 
 ### Level 2
-The fight gets fiercer: a powered-up enemy surrounded by a fire aura shoots fire orbs and needs **9 hits** to defeat.
+The fight gets fiercer: a powered-up enemy surrounded by a fire aura shoots fire orbs and needs **9 hits** to defeat. *(Below: Front Thunder against a fire orb.)*
 
 <p align="center"><img src="screenshots/level2_gameplay.jpg" alt="Level 2 gameplay" width="760"></p>
 
 ### Level 3: The Demon
-The final boss. Land **9 hits** on the Demon to win the game and restore peace to Arena.
+The final boss fires huge fire blasts. Land **9 hits** on the Demon to win the game and restore peace to Arena. *(Below: Hyper Power against the Demon's fire blast.)*
 
 <p align="center"><img src="screenshots/level3_gameplay.jpg" alt="Level 3 gameplay: the Demon boss" width="760"></p>
 
-> The gameplay images are built from the game's own sprites and backgrounds, placed at the exact positions `iDraw()` uses (hero, enemy, health bars, level label and score).
+> The gameplay and action images are built from the game's own sprites and backgrounds, placed at the positions `iDraw()` uses (hero, enemies, projectiles, health bars, level label and score). In the game, a power plays its casting animation first and then its projectile flies across the screen; each action image shows both moments together.
 
 ## ✨ Features
 
@@ -53,7 +53,13 @@ The final boss. Land **9 hits** on the Demon to win the game and restore peace t
 
 ## 🦸 Main Character: Aric
 
-Aric can run, jump and use **11 special powers**, each with its own animation and sound effect:
+Aric can run, jump and use **11 super powers**, each with its own animation and sound effect.
+
+### ⚡ Super powers in action
+
+<p align="center"><img src="screenshots/hero_super_powers.jpg" alt="Aric's 11 super powers in action" width="960"></p>
+
+### All moves
 
 <p align="center"><img src="screenshots/hero_moves.jpg" alt="Aric's moves and powers" width="900"></p>
 
@@ -90,12 +96,16 @@ Aric can run, jump and use **11 special powers**, each with its own animation an
 
 <p align="center"><img src="screenshots/enemies.jpg" alt="Enemies and the Demon boss" width="900"></p>
 
-| Enemy | Appears in | Health | Attack | Points per hit |
-|-------|-----------|--------|--------|----------------|
-| Flying enemies | Throughout (waves) | 1 hit | Fly into you | 4 |
-| Level 1 enemy | Level 1 | 6 hits | Fireballs | 10 |
-| Level 2 enemy | Level 2 | 9 hits | Fire orbs | 20 |
-| **The Demon** | Level 3 (boss) | 9 hits | Fire blasts | 30 |
+### 🔥 Enemy attacks
+
+<p align="center"><img src="screenshots/enemy_attacks.jpg" alt="Enemy and Demon attacks" width="900"></p>
+
+| Enemy | Appears in | Health | Attack | Damage to Aric | Points per hit |
+|-------|-----------|--------|--------|----------------|----------------|
+| Flying enemies | Throughout (waves) | 1 hit | Fly into you | Wears down health on contact | 4 |
+| Level 1 enemy | Level 1 | 6 hits | Fireball | −1 health stage | 10 |
+| Level 2 enemy | Level 2 | 9 hits | Fire orb | −2 health stages | 20 |
+| **The Demon** | Level 3 (boss) | 9 hits | Fire blast | −3 health stages | 30 |
 
 ### Winning and losing
 
