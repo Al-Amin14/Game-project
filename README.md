@@ -12,6 +12,27 @@ A 2D side-scrolling **action fighting game** written in **C++** with the **iGrap
 >
 > In **Level 2** the battle gets fiercer: Aric unleashes new powers, **Deathshade** joins the fight with his team, and the final goal is to defeat **the Demon** and restore peace to Arena.
 
+## 🗺️ Levels
+
+The game opens with a wave of **flying enemies**. After you destroy 5 of them, the three levels begin. The current level is shown at the top of the screen, next to your health bar and score.
+
+### Level 1
+A green winged enemy that throws fireballs while flying enemies keep attacking. It has a **6-hit** health bar.
+
+<p align="center"><img src="screenshots/level1_gameplay.jpg" alt="Level 1 gameplay" width="760"></p>
+
+### Level 2
+The fight gets fiercer: a powered-up enemy surrounded by a fire aura shoots fire orbs and needs **9 hits** to defeat.
+
+<p align="center"><img src="screenshots/level2_gameplay.jpg" alt="Level 2 gameplay" width="760"></p>
+
+### Level 3: The Demon
+The final boss. Land **9 hits** on the Demon to win the game and restore peace to Arena.
+
+<p align="center"><img src="screenshots/level3_gameplay.jpg" alt="Level 3 gameplay: the Demon boss" width="760"></p>
+
+> The gameplay images are built from the game's own sprites and backgrounds, placed at the exact positions `iDraw()` uses (hero, enemy, health bars, level label and score).
+
 ## ✨ Features
 
 - **Main menu** with Play, Instruction, Score Table and Level Story screens
@@ -29,6 +50,12 @@ A 2D side-scrolling **action fighting game** written in **C++** with the **iGrap
 - **Victory screen** when you defeat the boss; **Game Over** screen when your health runs out
 - **High-score table:** after a Game Over you enter your name; the **top 7** scores are saved to `high_score.txt` and shown sorted
 - **Audio:** looping menu music, button click sounds and a sound effect for each power
+
+## 🦸 Main Character: Aric
+
+Aric can run, jump and use **11 special powers**, each with its own animation and sound effect:
+
+<p align="center"><img src="screenshots/hero_moves.jpg" alt="Aric's moves and powers" width="900"></p>
 
 ## 🎮 Controls
 
@@ -59,16 +86,22 @@ A 2D side-scrolling **action fighting game** written in **C++** with the **iGrap
   <img src="screenshots/instruction.jpg" alt="Instruction screen" width="720">
 </p>
 
-## 🏆 Scoring
+## 👹 Enemies & the Demon
 
-| Target | Points per hit |
-|--------|----------------|
-| Flying enemies | 4 |
-| Second enemy | 10 |
-| Third enemy | 20 |
-| Demon boss | 30 |
+<p align="center"><img src="screenshots/enemies.jpg" alt="Enemies and the Demon boss" width="900"></p>
+
+| Enemy | Appears in | Health | Attack | Points per hit |
+|-------|-----------|--------|--------|----------------|
+| Flying enemies | Throughout (waves) | 1 hit | Fly into you | 4 |
+| Level 1 enemy | Level 1 | 6 hits | Fireballs | 10 |
+| Level 2 enemy | Level 2 | 9 hits | Fire orbs | 20 |
+| **The Demon** | Level 3 (boss) | 9 hits | Fire blasts | 30 |
+
+### Winning and losing
 
 Defeat the Demon to see the victory screen. If enemies hit you too often, your health bar empties and the game ends with a Game Over screen. You then enter your name, and your score is saved to the score table.
+
+### Level Story screen
 
 <p align="center">
   <img src="screenshots/level1.jpg" alt="Level 1 story screen" width="720">
@@ -120,6 +153,10 @@ Defeat the Demon to see the victory screen. If enemies hit you too often, your h
 4. Open the project in **Visual Studio**, make sure it links `winmm.lib` (needed for the sound functions), then build and run.
 
 > Run the game with the project folder as the working directory, so it can find the `bci\...`, `run\...` and `lgp\...` asset paths.
+
+## 🙏 Credits
+
+Some character sprites, backgrounds and music in this project come from third-party sources and fan art. They're used here for a non-commercial, educational project, and all rights belong to their original owners.
 
 ## 👤 Author
 
